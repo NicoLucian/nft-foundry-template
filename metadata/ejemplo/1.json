@@ -1,0 +1,15 @@
+{
+    "name": "Mi Primer NFT #1",
+    "description": "Pieza de ejemplo del template. Sube tu imagen a IPFS (Pinata / NFT.Storage) y reemplaza este CID por el tuyo.",
+    "image": "ipfs://CID_DE_TU_IMAGEN/imagen.png",
+    "attributes": [
+        {
+            "trait_type": "Rareza",
+            "value": "Ejemplo"
+        },
+        {
+            "trait_type": "Generacion",
+            "value": 1
+        }
+    ]
+}
